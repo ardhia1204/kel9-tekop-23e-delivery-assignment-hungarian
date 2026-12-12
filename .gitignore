@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+
+# Dataset dan hasil data lokal
+data/
+*.csv
+*.parquet
+
+# Cache Hugging Face
+.cache/
+huggingface/
