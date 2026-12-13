@@ -1,16 +1,21 @@
 
-# Python
+# Python cache
 __pycache__/
-*.pyc
-
-# Jupyter
-.ipynb_checkpoints/
+*.py[cod]
+*.so
 
 # Virtual environment
+.venv/
 venv/
-.env/
+env/
 
-# Dataset dan hasil data lokal
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Dataset dan hasil pemrosesan lokal
 data/
 *.csv
 *.parquet
@@ -18,3 +23,6 @@ data/
 # Cache Hugging Face
 .cache/
 huggingface/
+
+# Editor
+.vscode/
