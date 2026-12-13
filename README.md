@@ -29,4 +29,4 @@ pip install -r requirements.txt
 4. Jalankan Jupyter Notebook:
 jupyter notebook
 
-5Buka file notebook/optimasi_penugasan_kurir_hungarian.ipynb, kemudian jalankan setiap cell secara berurutan dari awal hingga akhir.
+5. Buka file notebook/optimasi_penugasan_kurir_hungarian.ipynb, kemudian jalankan setiap cell secara berurutan dari awal hingga akhir.
